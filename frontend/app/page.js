@@ -68,7 +68,7 @@ function Page() {
   
       let data = (await response).json();
       if (response.ok) {
-        
+        // move further and FIll all states to
       }
       else {
         alert(data.error || "Something went wrong");
@@ -104,7 +104,7 @@ function Page() {
                   type="button"
                   id="give_code"
                   onClick={() => {
-
+     
                   }}
                 >Submit</button>
               </div>
@@ -176,7 +176,7 @@ function Page() {
                 ))
               )}
             </div>
-            <h3>diff : {"fuck you"}</h3>
+            <h3>diff : {}</h3>
             <h3>formatted version of code : { }</h3>
 
             <textarea
