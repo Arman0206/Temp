@@ -3,6 +3,7 @@ const py = require("../languages/python");
 const java = require("../languages/java");
 const cpp = require("../languages/cpp");
 const formatCode = require("./formatter");
+//const processSecurityAndMath = require("./securityMath");
 // const securitty+
 function detect(filename, code) {
   if (filename.endsWith(".js")) return { lang: "javascript", confidence: 0.95 };
@@ -31,6 +32,7 @@ async function route(code, filename) {
   if (lang === "java") await java(code, report);
   if (lang === "cpp") await cpp(code, report);
   //report.formatted = await formatCode(code, lang);
+//  await processSecurityAndMath(code, report);
   return report;
 }
 module.exports = { route };
