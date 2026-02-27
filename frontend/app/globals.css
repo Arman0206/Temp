@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f7fb;
+  --foreground: #111;
+}
+
+/* GLOBAL RESET */
+* {
+  user-select: none;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+body {
+  background: linear-gradient(180deg, #f6f7fb, #eef1f6);
+  overflow-x: hidden;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MAIN WRAPPER */
+#main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  align-items: center;
+  justify-content: space-around;
+  width: 100vw;
+  background: transparent;
+}
+
+/* CARD BASE STYLE */
+#input_box,
+#output_box {
+  max-width: 100%;
+  width: 500px;
+  padding: 10px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  transition: all 0.25s ease;
+}
+
+#input_box:hover,
+#output_box:hover {
+  box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+}
+
+#combine {
+  display: flex;
+  width: 100%;
+  gap: 20px;
+  padding: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+#output_box {
+  width: 86%;
+}
+
+/* HEADINGS */
+#input_box h1,
+#output_box h1 {
+  padding: 6px;
+  width: 100%;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+/* TEXTAREA */
+textarea {
+  text-transform: none;
+  color: #111;
+  outline: none;
+  resize: none;
+  width: 100%;
+  height: 550px;
+  padding: 8px;
+  background: #f4f6fa;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+
+textarea:hover,
+textarea:focus {
+  background: #eef1f6;
+  border-color: rgba(0,0,0,0.12);
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05);
+}
+
+/* BUTTON ROW */
+#arrange {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 6px;
+}
+
+/* BUTTON DESIGN */
+#give_code {
+  padding: 6px 18px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ffffff, #f1f3f8);
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+#give_code:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  background: linear-gradient(135deg, #ffffff, #e9edf5);
+}
+
+#give_code:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+/* OUTPUT SECTION */
+#output_fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 6px;
+}
+
+/* SUGGESTIONS BOX */
+#suggest {
+  padding: 8px;
+  width: 100%;
+  background: linear-gradient(180deg, #f4f6fa, #eef1f6);
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+#suggest li {
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  padding: 3px 0;
+}
+
+/* ENTRY ANIMATION COVER */
+#cover {
+  position: fixed;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(circle at center, #111, #000);
+}
+
+#cover h1 {
+  font-size: 60px;
+  letter-spacing: 20px;
+  opacity: 0;
+  color: white;
+}
+
+/* GRAPH CARD */
+#graph_box {
+  width: 100%;
+  max-width: 700px;
+  min-width: 300px;
+  margin: 40px auto;
+  padding: 20px 18px 10px 18px;
+
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 16px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  transition: all 0.25s ease;
+}
+
+#graph_box:hover {
+  box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+}
+
+#graph_box h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* RESPONSIVE */
+@media (max-width: 750px) {
+  #input_box,
+  #output_box {
+    width: 400px;
+  }
+
+  #cover h1 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 460px) {
+  #input_box,
+  #output_box {
+    width: 250px;
+  }
+
+  textarea {
+    height: 350px;
+  }
+}
