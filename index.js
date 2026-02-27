@@ -50,9 +50,6 @@ async function getDeepAnalysis(cleanCode, detections, personA) {
     }
 }
 
-/**
- * Main analysis engine that accepts Person A's structure
- */
 async function analyze(personA) {
     // 1. Person B's Local Security Scan
     const { cleanCode, detections } = redactAndDetect(personA.code);
