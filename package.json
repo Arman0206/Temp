@@ -1,0 +1,20 @@
+{
+  "name": "temp_hackathon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "acorn": "^8.16.0",
+    "acorn-walk": "^8.3.5",
+    "java-parser": "^3.0.1",
+    "nodemon": "^3.1.14",
+    "prettier": "^3.8.1",
+    "prettier-plugin-java": "^2.8.1"
+  }
+}
