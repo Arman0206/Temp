@@ -1,17 +1,21 @@
 @import "tailwindcss";
 
-/* ================= ROOT VARIABLES ================= */
+
 
 :root {
   --bg: #0f1117;
-  --card: rgba(20, 22, 30, 0.75);
-  --border: rgba(255, 255, 255, 0.08);
+
+  /* lighter glass cards */
+  --card: rgba(34, 38, 55, 0.75);
+  --card-hover: rgba(48, 52, 75, 0.85);
+
+  --border: rgba(255, 255, 255, 0.10);
   --text: #e5e7eb;
   --muted: #9ca3af;
   --accent: #818cf8;
 }
 
-/* ================= GLOBAL RESET ================= */
+
 
 * {
   user-select: none;
@@ -22,7 +26,6 @@
   letter-spacing: 0.5px;
 }
 
-/* ================= BODY ================= */
 
 body {
   background: radial-gradient(circle at top, #141722, #0a0c12);
@@ -30,7 +33,7 @@ body {
   color: var(--text);
 }
 
-/* ================= MAIN WRAPPER ================= */
+
 
 #main {
   display: flex;
@@ -42,7 +45,7 @@ body {
   width: 100vw;
 }
 
-/* ================= CARD BASE ================= */
+
 
 #input_box,
 #output_box {
@@ -57,8 +60,8 @@ body {
   border: 1px solid var(--border);
 
   box-shadow:
-    0 10px 30px rgba(0, 0, 0, 0.5),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    0 10px 25px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
 
   transition: all 0.25s ease;
 }
@@ -66,9 +69,10 @@ body {
 #input_box:hover,
 #output_box:hover {
   transform: translateY(-2px);
+  background: var(--card-hover);
   box-shadow:
     0 18px 45px rgba(0, 0, 0, 0.6),
-    0 0 20px rgba(129, 140, 248, 0.15);
+    0 0 22px rgba(129, 140, 248, 0.25);
 }
 
 #combine {
@@ -85,7 +89,7 @@ body {
   width: 86%;
 }
 
-/* ================= HEADINGS ================= */
+
 
 #input_box h1,
 #output_box h1 {
@@ -98,7 +102,7 @@ body {
   color: var(--muted);
 }
 
-/* ================= TEXTAREA ================= */
+
 
 textarea {
   text-transform: none;
@@ -120,10 +124,9 @@ textarea:hover,
 textarea:focus {
   background: rgba(255, 255, 255, 0.06);
   border-color: rgba(129,140,248,0.4);
-  box-shadow: 0 0 0 3px rgba(129,140,248,0.25);
+  box-shadow: 0 0 0 3px rgba(129,140,248,0.6);
 }
 
-/* ================= BUTTON ROW ================= */
 
 #arrange {
   display: flex;
@@ -132,7 +135,7 @@ textarea:focus {
   margin-top: 10px;
 }
 
-/* ================= BUTTON ================= */
+
 
 #give_code {
   padding: 8px 20px;
@@ -151,14 +154,14 @@ textarea:focus {
 #give_code:hover {
   transform: translateY(-2px);
   background: linear-gradient(135deg, #2a2f40, #343a55);
-  box-shadow: 0 10px 25px rgba(129,140,248,0.35);
+  box-shadow: 0 10px 25px rgba(129,140,248,0.6);
 }
 
 #give_code:active {
   transform: scale(0.97);
 }
 
-/* ================= OUTPUT SECTION ================= */
+
 
 #output_fields {
   display: flex;
@@ -167,7 +170,7 @@ textarea:focus {
   padding: 6px;
 }
 
-/* ================= SUGGESTIONS BOX ================= */
+
 
 #suggest {
   padding: 12px;
@@ -187,7 +190,7 @@ textarea:focus {
   color: #d1d5db;
 }
 
-/* ================= ENTRY COVER ================= */
+
 
 #cover {
   position: fixed;
@@ -207,7 +210,7 @@ textarea:focus {
   color: white;
 }
 
-/* ================= GRAPH CARD ================= */
+
 
 #graph_box {
   width: 100%;
@@ -223,17 +226,18 @@ textarea:focus {
   border-radius: 22px;
 
   box-shadow:
-    0 15px 40px rgba(0,0,0,0.6),
-    inset 0 1px 0 rgba(255,255,255,0.05);
+    0 15px 35px rgba(0,0,0,0.55),
+    inset 0 1px 0 rgba(255,255,255,0.06);
 
   transition: all 0.25s ease;
 }
 
 #graph_box:hover {
   transform: translateY(-3px);
+  background: var(--card-hover);
   box-shadow:
     0 25px 55px rgba(0,0,0,0.7),
-    0 0 25px rgba(129,140,248,0.2);
+    0 0 25px rgba(129,140,248,0.25);
 }
 
 #graph_box h2 {
