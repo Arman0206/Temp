@@ -1,10 +1,8 @@
-const { analyze } = require('./index');
+const express=require('express');
 
-const personAInput = {
-    language: "python",
-    complexity: 15, // High complexity due to nested tries and regex
-    branch: 7,
-    code: `import os
+const analyse = require("./index.js")
+
+const code = `import os
 import json
 import io
 import re
@@ -46,7 +44,7 @@ class ChargesheetAssistant:
                 except Exception as e:
                     return {"error": str(e)}
         return {"error": "File not found"}`
-};
+
 
 async function runFinalTest() {
     console.log("🛠️  Running Final Audit on core.py...\n");

@@ -1,41 +1,32 @@
 {
-<<<<<<< HEAD
-  "name": "temp_hackathon",
+  "name": "ojass26-code-reviewer",
   "version": "1.0.0",
-  "description": "",
+  "type": "module",
+  "description": "An automated code quality analyzer for multiple languages.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon index.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
-  "author": "",
+  "keywords": [
+    "linter",
+    "ast",
+    "code-quality",
+    "ojass26"
+  ],
+  "author": "Your Team Name",
   "license": "ISC",
   "dependencies": {
     "acorn": "^8.16.0",
     "acorn-walk": "^8.3.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "groq-sdk": "^0.3.2",
     "java-parser": "^3.0.1",
-    "nodemon": "^3.1.14",
     "prettier": "^3.8.1",
     "prettier-plugin-java": "^2.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
-=======
-  "name": "npm-code-analyser",
-  "version": "1.0.0",
-  "description": "A simple npm package supporting ESM and CommonJS",
-  "main": "./dist/index.cjs",
-  "type": "module",
-  "module": "./dist/index.js",
-  "exports": {
-    "import": "./dist/index.js",
-    "require": "./dist/index.cjs"
-  },
-  "types": "./dist/index.d.ts",
-  "files": [
-    "dist"
-  ],
-  "keywords": [],
-  "author": "",
-  "license": "MIT"
-}
->>>>>>> origin/Sankalp
